@@ -1,6 +1,2 @@
-
-import { defineConfig } from 'vite';
-
-export default defineConfig({
-  base: '/wishstuff-stock-management/',
-});
+SUPABASE_URL: 'https://xpdmkvpkzkmgpfkhihks.supabase.co',
+SUPABASE_ANON_KEY: 'sb_publishable_I4GZUDJrE80ni8zepEMmhw_EVUd5PXs'
