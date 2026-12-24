@@ -5,7 +5,7 @@ const SUPABASE_ANON_KEY = window.WISHSTUFF_CONFIG?.SUPABASE_ANON_KEY || '';
 const STATUSES = ['List','Ordered','Shipping WH','Arrived WH','Shipping INA','Arrived WH INA','Shipping Admin','Arrived'];
 const STATUS_ICONS = {'List':'📦','Ordered':'🛒','Shipping WH':'📦','Arrived WH':'🏠','Shipping INA':'🚢','Arrived WH INA':'🏡','Shipping Admin':'🚚','Arrived':'✅'};
 const $ = (s) => document.querySelector(s);
-let supabase, currentUser, items = [], proofMap = new Map(), openGroups = new Set(STATUSES);
+let supabase, currentUser, items = [], proofMap = new Map(), openGroups = new Set();
 let editingId = null;
 
 const esc = (v='') => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
